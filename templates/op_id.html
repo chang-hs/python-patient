@@ -1,12 +1,12 @@
 
 {% extends "base.html" %}
-{% import "bootstrap/wtf.html" as wtf %}
+{% from "bootstrap5/form.html" import render_form %}
 
 {% block title %}Op_id入力{% endblock %}
 
 {% block page_content %}
 
 <h2>Op_id入力</h2>
-    {{ wtf.quick_form(form) }}
+    {{ render_form(form) }}
 </form>
 {% endblock %}
